@@ -1,4 +1,4 @@
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
 	<meta charset="utf-8">
@@ -101,4 +101,4 @@
 	</div><!--end of main-->
 	<script type="text/javascript" src="js/main.js" async></script>
 </body>
-</html>`
+</html>
